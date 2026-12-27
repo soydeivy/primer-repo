@@ -1,4 +1,4 @@
-# primer-repo
+# Repositorio 1
 Primer repositorio en GitHub
 
 ## descripción
